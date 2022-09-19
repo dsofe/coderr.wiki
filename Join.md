@@ -1,4 +1,4 @@
-### Multiple data sets
+### Multiple data sets: `full_join()`
 
 - merging rows, or compiling rows
 
