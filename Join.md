@@ -1,4 +1,4 @@
-## Multiple data sets; merging rows, or compiling rows
+### Multiple data sets; merging rows, or compiling rows
 
 ```
 # JOIN data sets
