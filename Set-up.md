@@ -1,4 +1,4 @@
-Core set up environment:
+### Core set up environment:
 
 ```
 # CLEAR environment --------------------
