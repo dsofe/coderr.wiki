@@ -24,5 +24,5 @@ suppressMessages(invisible(lapply(packages, library, character.only = TRUE)))
 cloudwd <- "C:/Users/smithda/OneDrive - NYC O365 HOSTED/r-posit"
 localwd <- "~/00-OneDrive-mirror/r-posit"
 
-set_wd(localwd)
+setwd(localwd)
 ```
