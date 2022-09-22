@@ -44,8 +44,11 @@ df2 <- df1 %>%
   mutate(sum_mass = sum(c_across(cols = starts_with("mass"))))
 # GOOD
 
+df3 <- df1 %>%
+  rowwise() %>%
+  mutate(sum_mass = sum(c_across(starts_with("mass"))))  # excluded `cols =`
 
-df3 <- df2 %>%
+df4 <- df3 %>%
   rowwise() %>%
 # mutate(count_homeworld = sum
 ## How to count values, 0/1, across rows?
