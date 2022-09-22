@@ -7,6 +7,8 @@
 <br>
 
 ```
+# rowwise()
+  # need to use this because some calculations cannot be done across rows, like mean--which is done column-wise
 # starts_with 
 # ends_with 
 
