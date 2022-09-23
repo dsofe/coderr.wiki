@@ -1,4 +1,4 @@
-### pivot_wider using col_ids, as grouping var
+### `pivot_wider()` using `id_cols =` (as grouping var, similar to `group_by()`)
 
 ```
 test <- warpbreaks
