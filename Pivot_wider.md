@@ -18,7 +18,11 @@ test3 <- test2 %>%
 
 test4 <- test1 %>%
   pivot_wider(id_cols = id, names_from = wool, values_from = breaks)
+# `tension` col dropped
+# H1: because it wasn't specified as a var to keep, and therefore be useful, as a grouping var.
+# `test5` tests this theory
 
 test5 <- test1 %>%
   pivot_wider(id_cols = c(id, tension), names_from = wool, values_from = breaks)
+# GOOD check
 ```
